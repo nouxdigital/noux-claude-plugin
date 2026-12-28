@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "noux": {
+      "type": "http",
+      "url": "https://mcp.noux.app/mcp"
+    }
+  }
+}

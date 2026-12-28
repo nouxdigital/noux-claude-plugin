@@ -1,0 +1,19 @@
+{
+  "name": "noux",
+  "displayName": "Noux",
+  "version": "0.1.0",
+  "description": "Noux digital sales rooms in Claude: meeting prep and follow-up, deal health reviews, and mutual action plans.",
+  "author": {
+    "name": "Noux",
+    "url": "https://noux.app"
+  },
+  "homepage": "https://noux.app",
+  "repository": "https://github.com/nouxdigital/noux-claude-plugin",
+  "license": "MIT",
+  "keywords": ["sales", "digital sales room", "mutual action plan", "meeting notes", "deal review"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://docs.nouxdigital.com/mcp/overview",
+  "supportUrl": "https://noux.app/support",
+  "privacyPolicyUrl": "https://nouxdigital.com/privacy-policy",
+  "termsOfServiceUrl": "https://nouxdigital.com/terms-of-service"
+}
