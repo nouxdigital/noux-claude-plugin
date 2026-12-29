@@ -28,7 +28,7 @@ The plugin provides skill instructions and a connection to the Noux MCP server a
 
 **Reading data.** Claude sends tool requests to Noux and receives the results needed to answer your question. Depending on your request and permissions, results can include rooms, members, visitors, invitations, comments, conversations, room activity, mutual action plans, and e-signature status. Noux Notetaker results can include meeting transcripts, summaries, and coaching notes.
 
-**Making changes.** The meeting and action plan skills show you the exact comment or proposed plan changes first. They post a room comment or create or update a plan and its items only after you confirm in chat. With read-only access, you can still review drafts and proposed changes.
+**Making changes.** The meeting and action plan skills show you the exact comment or proposed plan changes first. They post a room comment or create or update a plan and its items only after you confirm in chat. Noux may then email the people assigned to or following a changed plan item, and send them due date reminders. With read-only access, you can still review drafts and proposed changes.
 
 **Other Noux actions.** The connection also gives Claude the other Noux tools. When you ask, and your permissions allow it, Claude can create rooms, send invitations and update emails, add, move, or delete materials, use Quick Send, and connect rooms to deals in your CRM. The three skills don't use these tools. Whether Claude asks before each action depends on your tool permission settings in Claude.
 
