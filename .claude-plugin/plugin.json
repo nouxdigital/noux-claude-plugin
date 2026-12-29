@@ -7,11 +7,11 @@
     "name": "Noux",
     "url": "https://noux.app"
   },
-  "homepage": "https://noux.app",
+  "homepage": "https://nouxdigital.com",
   "repository": "https://github.com/nouxdigital/noux-claude-plugin",
   "license": "MIT",
   "keywords": ["sales", "digital sales room", "mutual action plan", "meeting notes", "deal review"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://docs.nouxdigital.com/mcp/overview",
   "supportUrl": "https://noux.app/support",
   "privacyPolicyUrl": "https://nouxdigital.com/privacy-policy",
